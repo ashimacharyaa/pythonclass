@@ -7,9 +7,9 @@ class MenuItem:
         if price <= 0:
             raise ValueError("Price must greater than zero")
 
-        self.item_id = item_id,
-        self.name = name,
-        self.price = price,
+        self.item_id = item_id
+        self.name = name
+        self.price = price
         self.category = category
     
     def display_info(self):
